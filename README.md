@@ -27,6 +27,8 @@ Building practical developer tools, security utilities, and indie products from 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[envburn](https://github.com/Aliakbar4k/envburn)** | Zero-knowledge, burn-after-reading `.env` & secret sharing platform with client-side AES-256-GCM encryption and hardened Docker setup. | `React` `TypeScript` `Express` `Web Crypto` `Docker` |
+| **[secpulse](https://github.com/Aliakbar4k/secpulse)** | Self-hosted Uptime, SSL/TLS expiry, and HTTP Security Posture Monitor (`A+` to `F` grader) with built-in SSRF protection and webhook alerts. | `React` `TypeScript` `Node TLS` `Express` `Docker` |
+| **[devsecops-saas-starter](https://github.com/Aliakbar4k/devsecops-saas-starter)** | Production-ready DevSecOps SaaS Starter Template with `scrypt` auth, HS256 JWT, RBAC, JSON audit logs, hardened Docker, and Trivy CI. | `TypeScript` `Express` `RBAC` `Trivy` `Docker` |
 | **[antik-notch](https://github.com/Aliakbar4k/antik-notch)** | Windows Dynamic Island / Notch app for Google Antigravity with live hooks, prayer times, lyrics, file shelf, and focus timer. | `Tauri v2` `Rust` `React` `TypeScript` |
 | **[osint-cli](https://github.com/Aliakbar4k/osint-cli)** | Lightweight educational OSINT CLI for public IP lookup, cross-platform username discovery, and offline phone metadata analysis. | `Python` `CLI` `OSINT` |
 

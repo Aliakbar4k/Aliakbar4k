@@ -6,7 +6,7 @@
 
 Building practical developer tools, security utilities, and indie products from scratch.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Aliakbar4k-181717?style=flat-square&logo=github)](https://github.com/Aliakbar4k)
+[![GitHub](https://img.shields.io/badge/GitHub-cybery7-181717?style=flat-square&logo=github)](https://github.com/cybery7)
 [![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%7C%20DevSecOps-0ea5e9?style=flat-square)]()
 [![Status](https://img.shields.io/badge/Building-Indie%20Products-22c55e?style=flat-square)]()
 
@@ -26,11 +26,11 @@ Building practical developer tools, security utilities, and indie products from 
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[envburn](https://github.com/Aliakbar4k/envburn)** | Zero-knowledge, burn-after-reading `.env` & secret sharing platform with client-side AES-256-GCM encryption and hardened Docker setup. | `React` `TypeScript` `Express` `Web Crypto` `Docker` |
-| **[secpulse](https://github.com/Aliakbar4k/secpulse)** | Self-hosted Uptime, SSL/TLS expiry, and HTTP Security Posture Monitor (`A+` to `F` grader) with built-in SSRF protection and webhook alerts. | `React` `TypeScript` `Node TLS` `Express` `Docker` |
-| **[devsecops-saas-starter](https://github.com/Aliakbar4k/devsecops-saas-starter)** | Production-ready DevSecOps SaaS Starter Template with `scrypt` auth, HS256 JWT, RBAC, JSON audit logs, hardened Docker, and Trivy CI. | `TypeScript` `Express` `RBAC` `Trivy` `Docker` |
-| **[antik-notch](https://github.com/Aliakbar4k/antik-notch)** | Windows Dynamic Island / Notch app for Google Antigravity with live hooks, prayer times, lyrics, file shelf, and focus timer. | `Tauri v2` `Rust` `React` `TypeScript` |
-| **[osint-cli](https://github.com/Aliakbar4k/osint-cli)** | Lightweight educational OSINT CLI for public IP lookup, cross-platform username discovery, and offline phone metadata analysis. | `Python` `CLI` `OSINT` |
+| **[envburn](https://github.com/cybery7/envburn)** | Zero-knowledge, burn-after-reading `.env` & secret sharing platform with client-side AES-256-GCM encryption and hardened Docker setup. | `React` `TypeScript` `Express` `Web Crypto` `Docker` |
+| **[secpulse](https://github.com/cybery7/secpulse)** | Self-hosted Uptime, SSL/TLS expiry, and HTTP Security Posture Monitor (`A+` to `F` grader) with built-in SSRF protection and webhook alerts. | `React` `TypeScript` `Node TLS` `Express` `Docker` |
+| **[devsecops-saas-starter](https://github.com/cybery7/devsecops-saas-starter)** | Production-ready DevSecOps SaaS Starter Template with `scrypt` auth, HS256 JWT, RBAC, JSON audit logs, hardened Docker, and Trivy CI. | `TypeScript` `Express` `RBAC` `Trivy` `Docker` |
+| **[antik-notch](https://github.com/cybery7/antik-notch)** | Windows Dynamic Island / Notch app for Google Antigravity with live hooks, prayer times, lyrics, file shelf, and focus timer. | `Tauri v2` `Rust` `React` `TypeScript` |
+| **[osint-cli](https://github.com/cybery7/osint-cli)** | Lightweight educational OSINT CLI for public IP lookup, cross-platform username discovery, and offline phone metadata analysis. | `Python` `CLI` `OSINT` |
 
 ---
 
@@ -50,8 +50,8 @@ Building practical developer tools, security utilities, and indie products from 
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aliakbar4k&show_icons=true&theme=tokyonight&hide_border=true" alt="Aliakbar4k GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aliakbar4k&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cybery7&show_icons=true&theme=tokyonight&hide_border=true" alt="cybery7 GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cybery7&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
